@@ -19,7 +19,7 @@ variables:
   tag: '$(Build.BuildId)'
 
 pool:
-  name: 'madhavi-pool'
+  name:'madhavi-pool'
 
 stages:
 - stage: Build
