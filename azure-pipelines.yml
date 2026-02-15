@@ -8,6 +8,7 @@ resources:
     - repository: self
 
 variables:
+  BUILDPLATFORM: linux/amd64   # 👈 added
   dockerRegistryServiceConnection: '0a8b7045-d1cd-473c-85d4-4a3d77fe1677'
   imageRepository: 'madhaviazure'
   containerRegistry: 'madhaviregistery.azurecr.io'
