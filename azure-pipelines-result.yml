@@ -8,7 +8,6 @@ trigger:
      - result/*
 
 resources:
- repositories:
    - repo: self
 
 variables:
